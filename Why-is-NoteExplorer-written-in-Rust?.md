@@ -12,9 +12,11 @@ A few Google searches later, I was convinced. ["Thought you loved Python? Wait u
 
 Boy, learning Rust was harder than I thought. I mean, I've learned about a dozen languages in my life, but most of them have been "managed", with a garbage collector. This was more like C++, which I have never fully understood.
 
-I spent the nights reading [the Rust Book](https://doc.rust-lang.org/book/) and starting on my project. I would sometimes read a chapter and not understand it. Wow, I must be a bad programmer.
+I spent the nights reading [the Rust Book](https://doc.rust-lang.org/book/) and starting on my project. I would read a chapter and not understand it, write some code and not getting it to compile.
 
-Lifetimes was hard to grasp, and I'm still not sure how it works. The life-saver in my case was [reference counting, Rc<T>](https://doc.rust-lang.org/stable/book/ch15-04-rc.html), since my references had no one owner. That took a few days and a lot of googling to figure out.
+["Why isn't this working? I'm getting crazy! I'm going to kill myself! Oh. I love coding!"](https://www.reddit.com/r/ProgrammerHumor/comments/kuh11f/the_four_horsemen_of_software_development/)
+
+Lifetimes, particularly for closures, was hard to grasp, and I'm still not sure how it works. The life-saver in my case was [reference counting, Rc<T>](https://doc.rust-lang.org/stable/book/ch15-04-rc.html), since my references had no one owner. That took a few days and a lot of googling to figure out.
 
 Long story short, Rust is clearly a great choice for such command-line tools. And it can be compiled for Windows, Mac OS and Linux.
 
@@ -26,7 +28,7 @@ However, developing in Rust is much more fun, so I don't mind the extra lines of
 
 You will probably notice that NoteExplorer is fast. Maybe so fast you won't believe it does what it does? Yeah, I get it. That's exactly the feeling I get when searching through files with [ripgrep](https://github.com/BurntSushi/ripgrep) by Andrew Gallant.
 
-Actually, ripgrep is also written in Rust, and they both use the same libraries.
+Actually, ripgrep is also written in Rust, and they both use the same libraries. In other words, it's not really because of my skills that NoteExplorer is fast, it's because of my choices.
 
 - Searching through directories for note files is done with [walkdir](https://docs.rs/walkdir/2.3.1/walkdir/). This is a Rust "crate" (library) written by ... Andrew Gallant! I started with the usual [`fs::read_dir()`](https://doc.rust-lang.org/std/fs/fn.read_dir.html), but walkdir is must faster!
 - Parsing text is done with [regex](https://docs.rs/regex/1.4.3/regex/). This is another Rust crate written by ... Andrew Gallant! Since ripgrep uses it, it's probably very fast.
@@ -41,4 +43,4 @@ On my personal note collection with about 500 notes (not much), execution time f
 
 The Python version takes about 1 second at best. The Rust version about 50 ms at best.
 
-Go Rust!
+Go Rust! I love you!

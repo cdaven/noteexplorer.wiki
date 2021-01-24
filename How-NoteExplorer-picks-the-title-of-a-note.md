@@ -33,6 +33,8 @@ Just your standard Markdown highest-level heading. Note that the first "heading 
 This is a story of long ago ...
 ```
 
+Note that headings inside code blocks are ignored.
+
 ## Filename
 
 Since filenames cannot contain all characters, and these rules are different on different operating systems, this is considered a fallback, and not recommended as you primary way to set the title.

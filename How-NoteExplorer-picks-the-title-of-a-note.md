@@ -4,7 +4,7 @@ Notes usually have titles, and they can be specified in three ways:
 2. You can put the title in a "heading 1" at the beginning of the note
 3. You can put the title in the note's filename
 
-NoteExplorer looks in these places from top to bottom, and uses the first title it can find.
+NoteExplorer looks in these places from top to bottom, and uses the first title it can find. This behaviour is copied from Zettlr, but also seems like the most reasonable way to do it.
 
 ## YAML Frontmatter
 

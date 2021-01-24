@@ -17,6 +17,12 @@ author: Bilbo Baggins
 ...
 ```
 
+There must be a space after the colon, and if the title contains a colon, it must be surrounded by quotes:
+
+```
+title: "There and back again: Chapter I"
+```
+
 ## Heading 1
 
 Just your standard Markdown highest-level heading. Note that the first "heading 1" will be used, if you have multiple in your note.

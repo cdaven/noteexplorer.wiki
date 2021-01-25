@@ -25,7 +25,7 @@ title: "There and back again: Chapter I"
 
 ## Heading 1
 
-Just your standard Markdown highest-level heading. Note that the first "heading 1" will be used, if you have multiple in your note.
+Using ATX-style Markdown highest-level heading. Note that the first "heading 1" will be used, if you have multiple in your note.
 
 ```md
 # An unexpected journey
@@ -33,7 +33,9 @@ Just your standard Markdown highest-level heading. Note that the first "heading 
 This is a story of long ago ...
 ```
 
-Note that headings inside code blocks are ignored.
+Note that headings inside code blocks are ignored, but not inside HTML comments.
+
+Note that Setext-style headings are not supported, where you put `========` on the following line.
 
 ## Filename
 

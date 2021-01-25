@@ -33,9 +33,10 @@ Using ATX-style Markdown highest-level heading. Note that the first "heading 1" 
 This is a story of long ago ...
 ```
 
-Note that headings inside code blocks are ignored, but not inside HTML comments.
+Some caveats:
 
-Note that Setext-style headings are not supported, where you put `========` on the following line.
+1. Headings inside code blocks are ignored, but not inside HTML comments.
+2. Setext-style headings are not supported, where you put `========` on the following line.
 
 ## Filename
 

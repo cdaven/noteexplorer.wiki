@@ -22,4 +22,4 @@ You _can_ keep writing after these backlinks, if you wish. The next time you run
 
 If you export your notes to HTML or PDF via Pandoc, you may want to style the backlinks section differently. You can e.g. add a HTML id or class to the heading, and exempt it from numbering or the table of contents.
 
-An example heading could be `"## Links to this note {#backlinks .unnumbered}"`. Read more [in the Pandoc manual](https://pandoc.org/MANUAL.html#pandocs-markdown).
+An example heading could be `## Links to this note {#backlinks .unnumbered}`. Read more [in the Pandoc manual](https://pandoc.org/MANUAL.html#pandocs-markdown).

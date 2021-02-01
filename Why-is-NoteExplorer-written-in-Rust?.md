@@ -41,6 +41,6 @@ Of course, Python is an interpreted language, and Rust is compiled to binaries, 
 
 On my personal note collection with about 500 notes (not much), execution time for the Rust version is more than 10x faster.
 
-The Python version takes about 1 second at best. The Rust version about 50 ms at best.
+The Python version takes about 1 second at best. The Rust version about 60 ms at best. Python can't even print Hello, world in less than 100 ms!
 
 Go Rust! I love you!

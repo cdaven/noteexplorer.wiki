@@ -10,17 +10,17 @@ A few Google searches later, I was convinced. ["Thought you loved Python? Wait u
 
 ## Learning Rust
 
-Boy, learning Rust was harder than I thought. I mean, I've learned about a dozen languages in my life, but most of them have been "managed", with a garbage collector. This was more like C++, which I have never fully understood.
+Boy, learning Rust was harder than I thought. I mean, I've learned about a dozen languages in my life, but most of them have been "managed", with a garbage collector. This was more like C++, which I have never fully understood (despite writing an iTunes clone with it).
 
 I spent the nights reading [the Rust Book](https://doc.rust-lang.org/book/) and starting on my project. I would read a chapter and not understand it, write some code and not getting it to compile.
 
 ["Why isn't this working? I'm getting crazy! I'm going to kill myself! Oh. I love coding!"](https://www.reddit.com/r/ProgrammerHumor/comments/kuh11f/the_four_horsemen_of_software_development/)
 
-Lifetimes, particularly for closures, was hard to grasp, and I'm still not sure how it works. The life-saver in my case was [reference counting, Rc<T>](https://doc.rust-lang.org/stable/book/ch15-04-rc.html), since my references had no one owner. That took a few days and a lot of googling to figure out.
+Lifetimes, particularly for closures, was hard to grasp, and I'm still not sure how it works. The life-saver in my case was [reference counting](https://doc.rust-lang.org/stable/book/ch15-04-rc.html), since my references had no one owner. That took a few days and a lot of googling to figure out.
 
 Long story short, Rust is clearly a great choice for such command-line tools. And it can be compiled for Windows, Mac OS and Linux.
 
-The Python version has ~400 lines of code and the Rust version ~850. Sure, the Rust version does more and is better, but developing in Python is faster.
+The Python version has ~400 lines of code and the Rust version ~850 (actually, 1200 lines after writing a more advanced Markdown parser). Sure, the Rust version does more and is better, but developing in Python is faster.
 
 However, developing in Rust is much more fun, so I don't mind the extra lines of code. Rust empowers me to write great code, and stops me from [shooting myself in the foot](http://www.toodarkpark.org/computers/humor/shoot-self-in-foot.html). Python doesn't trust my abilities as a programmer, and feels more like a language for beginners.
 
@@ -41,6 +41,6 @@ Of course, Python is an interpreted language, and Rust is compiled to binaries, 
 
 On my personal note collection with about 500 notes (not much), execution time for the Rust version is more than 10x faster.
 
-The Python version takes about 1 second at best. The Rust version about 60 ms at best. Python can't even print Hello, world in less than 100 ms!
+The Python version takes about 1 second at best. The Rust version about 60 ms at best. Python can't even `print("Hello, world")` in less than 100 ms!
 
-Go Rust! I love you!
+Go Rust! You're the best!

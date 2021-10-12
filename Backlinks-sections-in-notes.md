@@ -16,7 +16,7 @@ This is a story of long ago ...
 - [[The Fellowship of the Ring]]
 ```
 
-You _can_ keep writing after these backlinks, if you wish. The next time you run `update-backlinks`, the backlinks will be updated in-place, right after the heading.
+You _can_ continue writing the note below these backlinks, or move the section further up, if you wish. The next time you run `update-backlinks`, the backlinks will be updated in-place, right after the heading.
 
 ## Pandoc Export
 

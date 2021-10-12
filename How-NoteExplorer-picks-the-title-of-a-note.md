@@ -40,7 +40,7 @@ Some caveats:
 
 ## Filename
 
-Since filenames cannot contain all characters, and these rules are different on different operating systems, this is considered a fallback, and not recommended as you primary way to set the title.
+Putting the title only in the filename is not recommended, since filenames cannot contain all characters, and these naming rules are different on different operating systems.
 
 If the filename contains an ID, it is not included in the title.
 
